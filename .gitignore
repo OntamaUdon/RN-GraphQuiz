@@ -39,24 +39,3 @@ yarn-error.*
 # generated native folders
 /ios
 /android
-
-# IDE/editor
-.vscode/
-.idea/
-
-# Gradle / build caches
-.gradle/
-build/
-
-# Local EAS/credentials files (do NOT commit keys or credential dumps)
-.eas/
-credentials.json
-
-# More explicit keystore ignores (redundant with *.jks but keeps intent clear)
-android/keystore.jks
-**/keystore.jks
-
-# local secrets
-secrets.*
-.env
-.env.local

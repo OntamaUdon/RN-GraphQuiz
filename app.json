@@ -2,8 +2,8 @@
   "expo": {
     "name": "RN-GraphQuiz",
     "slug": "RN-GraphQuiz",
+    "scheme": "rngraphquiz",
     "version": "1.0.0",
-    "description": "Graph Speed Quiz - guess functions from animated graphs. Built with Expo.",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
@@ -18,21 +18,23 @@
     },
     "android": {
       "package": "com.ynbla.graphquiz",
-      "versionCode": 1,
-      "permissions": [],
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
+      "versionCode": 1,
       "edgeToEdgeEnabled": true
+    },
+    "updates": {
+      "enabled": true,
+      "fallbackToCacheTimeout": 0
+    },
+    "extra": {
+      "privacyPolicyUrl": "https://your-domain.example/privacy.html",
+      "supportEmail": "support@your-domain.example"
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    },
-    "extra": {
-      "eas": {
-        "projectId": "b2d78986-5af6-428b-a8a7-3e9cc1dd1bb4"
-      }
     }
   }
 }
